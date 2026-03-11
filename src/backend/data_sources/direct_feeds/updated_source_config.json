@@ -1,0 +1,31 @@
+{
+  "priority_sources": [
+    {
+      "name": "律动 (The Block)",
+      "url": "https://www.theblockbeats.info/",
+      "language": "zh",
+      "feed_type": "rss",
+      "feed_url": "https://api.theblockbeats.news/v2/rss/all",
+      "categories": ["news", "web3", "chinese"],
+      "update_frequency_minutes": 30
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/",
+      "language": "en",
+      "feed_type": "rss",
+      "feed_url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "categories": ["news", "web3", "english"],
+      "update_frequency_minutes": 15
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/",
+      "language": "en",
+      "feed_type": "rss",
+      "feed_url": "https://cointelegraph.com/rss",
+      "categories": ["news", "web3", "english"],
+      "update_frequency_minutes": 15
+    }
+  ]
+}
